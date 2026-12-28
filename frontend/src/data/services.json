@@ -1,0 +1,149 @@
+[
+  {
+    "slug": "contract-hiring",
+    "name": "Contract Hiring",
+    "shortName": "Contract",
+    "summary": "Skilled people for a fixed period",
+    "bestFor": "Projects, peak workload, leave cover",
+    "benefits": [
+      "Scale up or down",
+      "Quick start",
+      "Controlled cost"
+    ],
+    "description": "When your team faces a defined project, seasonal surge, or temporary vacancy, contract hiring brings in experienced professionals for the exact period you need them. Keep initiatives moving without delaying work or overextending permanent headcount.",
+    "howItWorks": [
+      {
+        "step": "01",
+        "title": "Define scope and duration",
+        "description": "Share the project goals, required skills, expected start date, and estimated assignment length."
+      },
+      {
+        "step": "02",
+        "title": "Receive vetted profiles",
+        "description": "We source available contract professionals and screen them for hands-on readiness and relevant credentials."
+      },
+      {
+        "step": "03",
+        "title": "Interview and select",
+        "description": "Meet shortlisted candidates, evaluate technical fit, and choose the professional best suited to your team."
+      },
+      {
+        "step": "04",
+        "title": "Start and stay supported",
+        "description": "Coordinate onboarding logistics and stay connected with our team throughout the contract period."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How long can a contract engagement last?",
+        "answer": "Contract lengths vary based on your project needs—from short-term coverage of a few weeks to multi-month assignments that can be extended if required."
+      },
+      {
+        "question": "Can we extend a contractor if the project grows?",
+        "answer": "Yes. Reach out before the current term ends and we can coordinate availability and extension details with the contractor."
+      },
+      {
+        "question": "Which industries do you support for contract hiring?",
+        "answer": "We support contract hiring across all nine industries listed on our site, including Healthcare, IT, Pharma & Scientific, Engineering, Finance, Aerospace, Manufacturing, and Federal & State."
+      }
+    ]
+  },
+  {
+    "slug": "contract-to-direct",
+    "name": "Contract-to-Direct",
+    "shortName": "Contract-to-Direct",
+    "summary": "Start on contract, convert if it fits",
+    "bestFor": "Testing fit before a permanent offer",
+    "benefits": [
+      "See real performance",
+      "Lower risk",
+      "Smooth transition"
+    ],
+    "description": "Contract-to-direct hiring lets your team and the candidate work together in real conditions before making a permanent commitment. Evaluate collaboration, problem-solving, and role fit on the job—then convert to a direct hire when both sides are confident.",
+    "howItWorks": [
+      {
+        "step": "01",
+        "title": "Align on long-term goals",
+        "description": "Outline both the immediate contract responsibilities and the expectations for a future permanent role."
+      },
+      {
+        "step": "02",
+        "title": "Screen for mutual fit",
+        "description": "We identify candidates open to a contract-to-direct path who bring both technical depth and long-term interest."
+      },
+      {
+        "step": "03",
+        "title": "Work together on contract",
+        "description": "The hire joins your team on a contract basis so you can observe real performance and day-to-day collaboration."
+      },
+      {
+        "step": "04",
+        "title": "Transition smoothly",
+        "description": "When you are ready to make a permanent offer, we help coordinate the conversion timeline and handoff."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the typical evaluation period before converting?",
+        "answer": "The contract phase depends on the role and your internal hiring cycle. We discuss expectations upfront so both you and the candidate have clarity."
+      },
+      {
+        "question": "Are candidates told the role is contract-to-direct?",
+        "answer": "Yes. Transparency is essential so candidates interested in long-term growth can evaluate the opportunity accurately from day one."
+      },
+      {
+        "question": "What if the role does not convert to permanent?",
+        "answer": "Because the initial phase is a contract engagement, either side can conclude at the agreed term without the disruption of a permanent separation."
+      }
+    ]
+  },
+  {
+    "slug": "direct-hiring",
+    "name": "Direct Hiring",
+    "shortName": "Direct",
+    "summary": "Permanent hires for your team",
+    "bestFor": "Long-term and leadership roles",
+    "benefits": [
+      "Targeted search",
+      "Screening",
+      "Onboarding support"
+    ],
+    "description": "Direct hiring focuses on finding permanent team members who bring the skills, judgment, and motivation to grow with your organization. From specialized individual contributors to senior executives, we manage targeted outreach and structured screening so you can focus on final decisions.",
+    "howItWorks": [
+      {
+        "step": "01",
+        "title": "Clarify role and team criteria",
+        "description": "We partner with hiring leaders to define must-have qualifications, leadership expectations, and team context."
+      },
+      {
+        "step": "02",
+        "title": "Conduct targeted search",
+        "description": "Our team reaches out to active and passive candidates with the right industry background and track record."
+      },
+      {
+        "step": "03",
+        "title": "Structured screening & interviews",
+        "description": "Review a focused shortlist of qualified finalists, gather feedback, and keep interview stages moving."
+      },
+      {
+        "step": "04",
+        "title": "Offer and onboarding support",
+        "description": "We help coordinate offer communication, notice periods, and early check-ins as your new hire settles in."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What kinds of roles are best suited for direct hiring?",
+        "answer": "Permanent core-team roles, niche technical specialists, department managers, and confidential executive searches (such as CEO, CFO, and CTO)."
+      },
+      {
+        "question": "How do you screen direct-hire candidates?",
+        "answer": "We review resumes, career history, role-specific competencies, relevant credentials or licences, and alignment with the hiring manager's stated priorities."
+      },
+      {
+        "question": "Do you handle confidential leadership searches?",
+        "answer": "Yes. For executive and sensitive roles, we follow a discreet outreach and communication process tailored to your confidentiality requirements."
+      }
+    ]
+  }
+]

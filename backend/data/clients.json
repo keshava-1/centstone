@@ -1,0 +1,20 @@
+[
+  { "name": "State of Delaware", "category": "Government and education" },
+  { "name": "State of South Carolina", "category": "Government and education" },
+  { "name": "Federal Way Public School", "category": "Government and education" },
+  { "name": "Rite Aid", "category": "Healthcare" },
+  { "name": "Recover Care", "category": "Healthcare" },
+  { "name": "Power Back", "category": "Healthcare" },
+  { "name": "Opco Skilled", "category": "Healthcare" },
+  { "name": "Ahava Healthcare", "category": "Healthcare" },
+  { "name": "Autumn Lake", "category": "Healthcare" },
+  { "name": "Blue Sky Therapy", "category": "Healthcare" },
+  { "name": "Genesis", "category": "Healthcare" },
+  { "name": "Yes Care", "category": "Healthcare" },
+  { "name": "Sagora", "category": "Healthcare" },
+  { "name": "Ucompli", "category": "Business and technology" },
+  { "name": "Quest Global", "category": "Business and technology" },
+  { "name": "Career Staff Unlimited", "category": "Business and technology" },
+  { "name": "Sequoia", "category": "Business and technology" },
+  { "name": "Benchmark", "category": "Business and technology" }
+]

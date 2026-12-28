@@ -1,0 +1,65 @@
+[
+  {
+    "id": "internal-recruiter",
+    "title": "Recruiter",
+    "department": "Talent Acquisition",
+    "location": "Hazlet, NJ (Hybrid)",
+    "type": "Full-time",
+    "sample": true,
+    "summary": "Manage end-to-end candidate outreach, screening, and interview coordination across one or more core staffing verticals.",
+    "responsibilities": [
+      "Partner with account managers to understand role scope, timelines, and required qualifications.",
+      "Source, screen, and present qualified candidates for contract, contract-to-direct, and direct roles.",
+      "Coordinate interview schedules, share timely feedback, and guide candidates through offers.",
+      "Maintain accurate notes and candidate records throughout the recruiting workflow."
+    ],
+    "requirements": [
+      "Experience in agency recruiting, staffing, or full-cycle talent acquisition.",
+      "Strong written and verbal communication with high attention to detail.",
+      "Comfort managing multiple open requisitions simultaneously.",
+      "Collaborative mindset and commitment to responsive candidate care."
+    ]
+  },
+  {
+    "id": "internal-account-manager",
+    "title": "Account Manager",
+    "department": "Client Services",
+    "location": "New York, NY / Remote (US)",
+    "type": "Full-time",
+    "sample": true,
+    "summary": "Serve as the primary point of contact for hiring managers, translating workforce needs into clear hiring plans.",
+    "responsibilities": [
+      "Build and maintain relationships with employers across assigned industries.",
+      "Conduct role intake calls to clarify technical criteria, team fit, and hiring model.",
+      "Coordinate with recruiting and sourcing teams to deliver focused candidate shortlists.",
+      "Check in regularly post-placement to support onboarding and ongoing satisfaction."
+    ],
+    "requirements": [
+      "Background in B2B account management, staffing sales, or client delivery.",
+      "Ability to communicate clearly with both technical and executive stakeholders.",
+      "Organized approach to tracking open roles, feedback, and follow-ups.",
+      "Integrity and preference for long-term client relationships."
+    ]
+  },
+  {
+    "id": "internal-sourcing-specialist",
+    "title": "Sourcing Specialist",
+    "department": "Talent Acquisition",
+    "location": "Hyderabad, India / Remote",
+    "type": "Full-time",
+    "sample": true,
+    "summary": "Research talent markets and identify passive and active candidates for specialized roles across US and global industries.",
+    "responsibilities": [
+      "Develop search strategies using job boards, professional networks, and referrals.",
+      "Evaluate candidate profiles against role requirements and industry credentials.",
+      "Initiate personalized outreach and schedule introductory screens for recruiters.",
+      "Share market insights on skill availability and role alignment."
+    ],
+    "requirements": [
+      "Familiarity with Boolean search, sourcing tools, and structured screening.",
+      "Strong reading comprehension across technical, healthcare, or corporate job descriptions.",
+      "Reliable follow-through and concise documentation skills.",
+      "Eagerness to learn specialized industry recruiting."
+    ]
+  }
+]

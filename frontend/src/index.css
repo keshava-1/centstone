@@ -1,0 +1,260 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", ui-serif, Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Chosen Brand & UI Palette */
+  /* Primary: Logo Red #F2101C | Charcoal: #141414 | Background: #FFFFFF | Alternate Section: #F7F7F7 | Text: #252A32 */
+  --color-navy-950: #0A0A0A;
+  --color-navy-900: #141414;
+  --color-navy-800: #242424;
+  --color-navy-700: #3A3A3A;
+  --color-navy-100: #EAEAEA;
+  --color-navy-50: #F7F7F7;
+
+  /* Semantic Ink Aliases (mapped to Charcoal #141414 & Text #252A32) */
+  --color-ink-950: #141414;
+  --color-ink-900: #252A32;
+  --color-ink-800: #3A3A3A;
+  --color-ink-700: #4F4F4F;
+  --color-ink-100: #EAEAEA;
+  --color-ink-50: #F7F7F7;
+
+  /* Section & Surface Neutrals */
+  --color-surface: #F7F7F7;
+  --color-surface-alt: #EFEFEF;
+
+  /* Primary CTA Red (sampled from centstone-logo.png) */
+  --color-accent: #F2101C;
+  --color-accent-hover: #D00D17;
+  --color-accent-light: #FEF2F2;
+  --color-accent-soft: #F99196;
+
+  /* Borders & Muted Text */
+  --color-border: #EAEAEA;
+  --color-border-strong: #D6D6D6;
+  --color-muted: #555555;
+
+  /* Consistent Shadows (derived from Charcoal #141414) */
+  --shadow-soft: 0 10px 34px -12px rgba(20, 20, 20, 0.12);
+  --shadow-lift: 0 22px 44px -18px rgba(20, 20, 20, 0.20);
+  --shadow-header: 0 6px 24px -10px rgba(20, 20, 20, 0.10);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    color: #252A32;
+    background-color: #FFFFFF;
+    font-size: 17px;
+    line-height: 1.65;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    font-variation-settings: "SOFT" 40, "WONK" 0;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+}
+
+/* Staggered hero entrance & subtle settling zoom */
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroPhotoSettle {
+  from {
+    transform: scale(1.06);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+.hero-enter {
+  animation: heroFadeUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-enter-1 { animation-delay: 60ms; }
+.hero-enter-2 { animation-delay: 140ms; }
+.hero-enter-3 { animation-delay: 240ms; }
+.hero-enter-4 { animation-delay: 340ms; }
+.hero-enter-5 { animation-delay: 420ms; }
+
+.hero-bg-settle {
+  animation: heroPhotoSettle 1.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Subtle editorial fade-up reveal on scroll */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Slow client marquee */
+@keyframes clientMarquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: clientMarquee 42s linear infinite;
+}
+
+.marquee-wrapper:hover .marquee-track,
+.marquee-wrapper:focus-within .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Ambient background animations (GPU-composited, subtle corporate motion) */
+@keyframes floatBubbleA {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(28px, -24px, 0) scale(1.06);
+  }
+}
+
+@keyframes floatBubbleB {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-26px, 22px, 0) scale(0.95);
+  }
+}
+
+@keyframes floatParticle {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(0.95);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translate3d(16px, -26px, 0) scale(1.15);
+    opacity: 0.9;
+  }
+}
+
+@keyframes dotWaveShift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(-26px, 12px, 0);
+  }
+}
+
+@keyframes floatCard {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+.animate-bubble-a {
+  animation: floatBubbleA 14s ease-in-out infinite;
+}
+
+.animate-bubble-b {
+  animation: floatBubbleB 18s ease-in-out infinite;
+}
+
+.animate-particle {
+  animation: floatParticle 10s ease-in-out infinite;
+}
+
+.animate-dot-wave {
+  animation: dotWaveShift 14s ease-in-out infinite;
+}
+
+.animate-float-card {
+  animation: floatCard 5.5s ease-in-out infinite;
+}
+
+.animate-float-card-delayed {
+  animation: floatCard 6.5s ease-in-out -2.5s infinite;
+}
+
+/* Subtle architectural background textures */
+.bg-grid-light {
+  background-image:
+    radial-gradient(circle at 85% 15%, rgba(242, 16, 28, 0.045), transparent 42%),
+    radial-gradient(circle at 12% 85%, rgba(20, 20, 20, 0.035), transparent 45%),
+    radial-gradient(rgba(20, 20, 20, 0.06) 1px, transparent 1px);
+  background-size: auto, auto, 24px 24px;
+}
+
+.bg-grid-navy {
+  background-image:
+    radial-gradient(circle at 82% 18%, rgba(242, 16, 28, 0.14), transparent 42%),
+    radial-gradient(circle at 15% 82%, rgba(255, 255, 255, 0.05), transparent 48%),
+    radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: auto, auto, 24px 24px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .hero-enter,
+  .hero-bg-settle,
+  .animate-bubble-a,
+  .animate-bubble-b,
+  .animate-particle,
+  .animate-dot-wave,
+  .animate-float-card,
+  .animate-float-card-delayed {
+    animation: none !important;
+  }
+  .hero-enter,
+  .hero-bg-settle {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .marquee-track {
+    animation: none;
+    flex-wrap: wrap;
+    width: auto;
+    justify-content: center;
+  }
+}

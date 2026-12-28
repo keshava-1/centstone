@@ -1,0 +1,349 @@
+[
+  {
+    "id": "what-is-centstone",
+    "category": "Company",
+    "question": "What is Centstone?",
+    "keywords": [
+      "centstone",
+      "about centstone",
+      "who is centstone",
+      "what is centstone",
+      "staffing company",
+      "staffing agency",
+      "overview",
+      "company"
+    ],
+    "answer": "A staffing company connecting employers and job seekers.",
+    "link": "/"
+  },
+  {
+    "id": "industries",
+    "category": "Company",
+    "question": "Which industries do you serve?",
+    "keywords": [
+      "industries",
+      "industry",
+      "sectors",
+      "sector",
+      "fields",
+      "specialties",
+      "domains",
+      "healthcare",
+      "pharma",
+      "scientific",
+      "engineering",
+      "finance",
+      "aerospace",
+      "manufacturing",
+      "federal",
+      "executive",
+      "information technology"
+    ],
+    "answer": "Healthcare, IT, Pharma & Scientific, Engineering, Finance, Executive Staffing, Aerospace, Manufacturing, and Federal & State.",
+    "link": "/industries"
+  },
+  {
+    "id": "clients",
+    "category": "Company",
+    "question": "Who are your clients?",
+    "keywords": [
+      "clients",
+      "client",
+      "customers",
+      "customer",
+      "organizations",
+      "partners",
+      "companies you work with",
+      "who do you work with"
+    ],
+    "answer": "See the Our Clients page.",
+    "link": "/our-clients"
+  },
+  {
+    "id": "facts-and-figures",
+    "category": "Company",
+    "question": "What are your facts and figures?",
+    "keywords": [
+      "facts",
+      "figures",
+      "facts and figures",
+      "stats",
+      "statistics",
+      "numbers",
+      "metrics",
+      "years of experience",
+      "experience",
+      "placed",
+      "placements",
+      "track record"
+    ],
+    "answer": "As published on centstone.com: 200+ happy clients, 350+ current openings, 600+ placed and 20+ years of experience.",
+    "link": "/"
+  },
+  {
+    "id": "official-website",
+    "category": "Company",
+    "question": "Is this the official website?",
+    "keywords": [
+      "official",
+      "official website",
+      "official site",
+      "real website",
+      "real site",
+      "legit",
+      "legitimate",
+      "concept",
+      "redesign",
+      "assignment"
+    ],
+    "answer": "No, it is a concept redesign made for an assignment.",
+    "link": "/"
+  },
+  {
+    "id": "services-overview",
+    "category": "Services",
+    "question": "What services do you offer?",
+    "keywords": [
+      "services",
+      "service",
+      "offer",
+      "offerings",
+      "solutions",
+      "staffing services",
+      "hiring services",
+      "what do you do",
+      "provide"
+    ],
+    "answer": "Contract, contract-to-direct and direct hiring.",
+    "link": "/services"
+  },
+  {
+    "id": "contract-hiring",
+    "category": "Services",
+    "question": "What is contract hiring?",
+    "keywords": [
+      "contract hiring",
+      "contract",
+      "contractor",
+      "contractors",
+      "temporary",
+      "temp",
+      "fixed period",
+      "short term",
+      "project",
+      "projects",
+      "leave cover"
+    ],
+    "answer": "Skilled people for a fixed period, such as projects or leave cover.",
+    "link": "/services/contract-hiring"
+  },
+  {
+    "id": "contract-to-direct",
+    "category": "Services",
+    "question": "What is contract-to-direct?",
+    "keywords": [
+      "contract to direct",
+      "contract to hire",
+      "temp to perm",
+      "convert",
+      "conversion",
+      "try before",
+      "test fit"
+    ],
+    "answer": "A contract start that may become a permanent role.",
+    "link": "/services/contract-to-direct"
+  },
+  {
+    "id": "direct-hiring",
+    "category": "Services",
+    "question": "What is direct hiring?",
+    "keywords": [
+      "direct hiring",
+      "direct hire",
+      "direct",
+      "permanent",
+      "permanent role",
+      "full time",
+      "long term",
+      "perm"
+    ],
+    "answer": "Permanent hiring for your team.",
+    "link": "/services/direct-hiring"
+  },
+  {
+    "id": "find-job",
+    "category": "Job seekers",
+    "question": "How do I find a job?",
+    "keywords": [
+      "find job",
+      "find a job",
+      "job",
+      "jobs",
+      "openings",
+      "roles",
+      "positions",
+      "vacancies",
+      "search jobs",
+      "browse jobs",
+      "looking for work",
+      "job seekers"
+    ],
+    "answer": "Search the Job Seekers page and open a role to apply. Listings here are samples.",
+    "link": "/jobs"
+  },
+  {
+    "id": "send-resume",
+    "category": "Job seekers",
+    "question": "How do I send my resume?",
+    "keywords": [
+      "resume",
+      "resumes",
+      "cv",
+      "upload resume",
+      "submit resume",
+      "send resume",
+      "pdf",
+      "docx",
+      "5 mb",
+      "upload",
+      "submit"
+    ],
+    "answer": "Use the form on the Job Seekers page. PDF or DOCX, up to 5 MB.",
+    "link": "/jobs"
+  },
+  {
+    "id": "apply-without-job",
+    "category": "Job seekers",
+    "question": "Can I apply without a matching job?",
+    "keywords": [
+      "without matching",
+      "no matching",
+      "matching job",
+      "talent pool",
+      "general application",
+      "unlisted",
+      "no open role",
+      "without a job",
+      "apply anyway",
+      "general resume"
+    ],
+    "answer": "Yes, send your resume using the form on the Job Seekers page.",
+    "link": "/jobs"
+  },
+  {
+    "id": "careers-at-centstone",
+    "category": "Job seekers",
+    "question": "Can I work at Centstone itself?",
+    "keywords": [
+      "careers",
+      "career",
+      "work at centstone",
+      "join centstone",
+      "work for centstone",
+      "internal",
+      "recruiter",
+      "account manager",
+      "itself",
+      "hiring internally"
+    ],
+    "answer": "See the Careers page. Openings here are samples.",
+    "link": "/careers"
+  },
+  {
+    "id": "how-to-hire",
+    "category": "Employers",
+    "question": "How can I hire people?",
+    "keywords": [
+      "hire",
+      "hiring",
+      "hire people",
+      "hire talent",
+      "employer",
+      "employers",
+      "recruit",
+      "find candidates",
+      "staff my team",
+      "requirements",
+      "request talent"
+    ],
+    "answer": "Send your requirements on the Employers page.",
+    "link": "/employers"
+  },
+  {
+    "id": "which-hiring-option",
+    "category": "Employers",
+    "question": "Which hiring option should I choose?",
+    "keywords": [
+      "hiring option",
+      "hiring options",
+      "hiring model",
+      "which option",
+      "choose",
+      "compare",
+      "difference between",
+      "recommend",
+      "best option",
+      "should i choose"
+    ],
+    "answer": "Contract for short-term needs, contract-to-direct to test fit first, direct for permanent roles.",
+    "link": "/services"
+  },
+  {
+    "id": "offices",
+    "category": "Contact",
+    "question": "Where are your offices?",
+    "keywords": [
+      "offices",
+      "office",
+      "locations",
+      "location",
+      "branches",
+      "cities",
+      "states",
+      "new york office",
+      "virginia office",
+      "delaware office",
+      "hyderabad office",
+      "india office",
+      "addresses"
+    ],
+    "answer": "New Jersey (headquarters), New York, Virginia, Delaware and Hyderabad.",
+    "link": "/contact"
+  },
+  {
+    "id": "headquarters",
+    "category": "Contact",
+    "question": "Where is the headquarters?",
+    "keywords": [
+      "headquarters",
+      "hq",
+      "main office",
+      "head office",
+      "new jersey",
+      "hazlet",
+      "nj",
+      "3400"
+    ],
+    "answer": "3400 State Route 35, Suite 9B, Hazlet, NJ 07730.",
+    "link": "/contact"
+  },
+  {
+    "id": "contact-info",
+    "category": "Contact",
+    "question": "How do I contact you?",
+    "keywords": [
+      "contact",
+      "email",
+      "phone",
+      "call",
+      "telephone",
+      "number",
+      "reach",
+      "get in touch",
+      "talk",
+      "hr"
+    ],
+    "answer": "Email hr@centstone.com or call (332) 255-7171.",
+    "link": "/contact"
+  }
+]

@@ -1,0 +1,155 @@
+{
+  "name": "Centstone",
+  "legalName": "Centstone",
+  "tagline": "The right people. The right roles.",
+  "shortDescription": "Connecting employers and job seekers across specialized industries through contract, contract-to-direct, and direct hiring.",
+  "conceptLabel": "Concept redesign, not the official site",
+  "contact": {
+    "email": "hr@centstone.com",
+    "phone": "(332) 255-7171",
+    "phoneHref": "tel:+13322557171",
+    "linkedin": "https://www.linkedin.com/company/centstone",
+    "hqAddress": "3400 State Route 35, Suite 9B, Hazlet, NJ 07730"
+  },
+  "home": {
+    "hero": {
+      "headline": "The right people. The right roles.",
+      "subtext": "Centstone connects employers and job seekers through contract, contract-to-direct and direct hiring."
+    },
+    "audienceCards": [
+      {
+        "id": "employers",
+        "eyebrow": "For Employers",
+        "title": "I'm hiring",
+        "description": "Add qualified talent to your team on a timeline and hiring model that fits your workload.",
+        "points": [
+          "Screened shortlists aligned to your role requirements",
+          "Flexible contract, contract-to-direct, and direct hiring",
+          "Clear communication from intake through start date"
+        ],
+        "ctaLabel": "Hire talent",
+        "ctaTo": "/employers"
+      },
+      {
+        "id": "job-seekers",
+        "eyebrow": "For Job Seekers",
+        "title": "I'm looking for work",
+        "description": "Explore open roles across specialized industries and submit your resume directly.",
+        "points": [
+          "Search opportunities by industry, location, and type",
+          "Straightforward role summaries and requirement lists",
+          "Simple application with PDF or DOCX resume upload"
+        ],
+        "ctaLabel": "Find jobs",
+        "ctaTo": "/jobs"
+      }
+    ],
+    "howItWorks": [
+      {
+        "step": "01",
+        "title": "Tell us what you need",
+        "description": "Share your role scope, must-have qualifications, timeline, and preferred hiring model."
+      },
+      {
+        "step": "02",
+        "title": "We shortlist",
+        "description": "Our recruiters source and screen candidates against your technical, industry, and team criteria."
+      },
+      {
+        "step": "03",
+        "title": "You interview",
+        "description": "Review a focused set of profiles, coordinate interviews, and give straightforward feedback."
+      },
+      {
+        "step": "04",
+        "title": "Start work",
+        "description": "Finalize offers, complete onboarding steps, and stay supported through the transition."
+      }
+    ]
+  },
+  "employers": {
+    "headline": "Build your team without the guesswork",
+    "subtext": "Whether you are covering a critical project or filling a permanent role, we help you define the need, screen candidates carefully, and move forward with clarity.",
+    "whatYouGet": [
+      {
+        "title": "Screened shortlists",
+        "description": "Every candidate is reviewed against your stated skills, experience, and compliance needs before reaching your desk."
+      },
+      {
+        "title": "Flexible hiring models",
+        "description": "Choose contract, contract-to-direct, or direct hiring depending on budget, urgency, and role duration."
+      },
+      {
+        "title": "Industry-focused search",
+        "description": "Recruiting coverage across Healthcare, IT, Pharma & Scientific, Engineering, Finance, Executive, Aerospace, Manufacturing, and Federal & State."
+      },
+      {
+        "title": "Regular updates",
+        "description": "Consistent check-ins on search progress, candidate availability, and interview scheduling."
+      },
+      {
+        "title": "Post-placement support",
+        "description": "Follow-through after start date to address onboarding questions and keep both sides aligned."
+      }
+    ],
+    "hiringComparison": [
+      {
+        "model": "Contract",
+        "slug": "contract-hiring",
+        "bestFor": "Projects, peak workload, leave cover",
+        "commitment": "Fixed term or project duration",
+        "whenToChoose": "When you need specific skills quickly without adding permanent headcount."
+      },
+      {
+        "model": "Contract-to-Direct",
+        "slug": "contract-to-direct",
+        "bestFor": "Testing fit before a permanent offer",
+        "commitment": "Initial contract with option to convert",
+        "whenToChoose": "When you want to see on-the-job performance before making a long-term commitment."
+      },
+      {
+        "model": "Direct",
+        "slug": "direct-hiring",
+        "bestFor": "Long-term and leadership roles",
+        "commitment": "Permanent hire on your payroll",
+        "whenToChoose": "When the position is core to your team and you are ready to hire permanently."
+      }
+    ]
+  },
+  "jobSeekers": {
+    "headline": "Find your next role",
+    "subtext": "Browse open positions across nine specialized industries. Filter by sector, location, or hiring type to find roles that match your background.",
+    "tips": [
+      {
+        "title": "Resume tips",
+        "description": "Keep your resume clear and scannable. Highlight recent tools, licences, certifications, and concrete responsibilities that match the roles you want next."
+      },
+      {
+        "title": "Interview preparation",
+        "description": "Review the job description carefully, prepare two or three examples of relevant work, and write down thoughtful questions about the team, scope, and expectations."
+      },
+      {
+        "title": "What happens after applying",
+        "description": "Once your application is submitted, a recruiter reviews your resume against the role requirements. If there is a strong match, we reach out to discuss next steps and timeline."
+      }
+    ]
+  },
+  "careers": {
+    "headline": "Work at Centstone",
+    "subtext": "Join a staffing team built on clear communication, thoughtful matching, and practical support for both employers and candidates.",
+    "whyJoin": [
+      {
+        "title": "Meaningful work across sectors",
+        "description": "Help connect skilled professionals with organizations in Healthcare, IT, Pharma, Engineering, Finance, Aerospace, Manufacturing, and the public sector."
+      },
+      {
+        "title": "Clear expectations and collaboration",
+        "description": "Work closely with account managers and fellow recruiters in a straightforward, team-oriented environment."
+      },
+      {
+        "title": "Room to grow your craft",
+        "description": "Build deep recruiting, sourcing, and client-service skills across contract, contract-to-direct, and direct hiring."
+      }
+    ]
+  }
+}

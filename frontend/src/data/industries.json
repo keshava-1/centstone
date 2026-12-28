@@ -1,0 +1,190 @@
+[
+  {
+    "slug": "information-technology",
+    "name": "Information Technology",
+    "icon": "MonitorCode",
+    "shortDescription": "We help you hire IT people to build, run and secure your systems.",
+    "headline": "Tech teams that deliver",
+    "intro": "We help you hire IT people to build, run and secure your systems.",
+    "expertise": "We look at the stack, certifications and project experience each role needs.",
+    "typicalRoles": [
+      "Software developer",
+      "System administrator",
+      "Cyber security specialist",
+      "Project manager"
+    ],
+    "talentNetwork": "Reach developer, infrastructure and security candidates.",
+    "tailoredSearch": "We start with your role, team and timeline, then plan the information technology search around them.",
+    "screening": "Technical assessment matched to your tools, plus communication fit.",
+    "flexibleStaffing": "Add contract support for busy periods and scale back when the work is done.",
+    "fasterHiring": "Clear briefs and regular updates keep your information technology hiring moving.",
+    "afterPlacement": "We stay in touch through onboarding and help settle any early issues."
+  },
+  {
+    "slug": "healthcare",
+    "name": "Healthcare",
+    "icon": "HeartPulse",
+    "shortDescription": "Staffing support for hospitals, clinics and long-term care.",
+    "headline": "People who keep care moving",
+    "intro": "Staffing support for hospitals, clinics and long-term care.",
+    "expertise": "Care settings differ, so we match experience to your patients and shifts.",
+    "typicalRoles": [
+      "Registered nurse",
+      "Physician",
+      "Allied health professional",
+      "Administrative staff"
+    ],
+    "talentNetwork": "Clinical and non-clinical candidates for short or long assignments.",
+    "tailoredSearch": "We start with your role, team and timeline, then plan the healthcare search around them.",
+    "screening": "Licence, credential and compliance checks before placement.",
+    "flexibleStaffing": "Add contract support for busy periods and scale back when the work is done.",
+    "fasterHiring": "Clear briefs and regular updates keep your healthcare hiring moving.",
+    "afterPlacement": "We stay in touch through onboarding and help settle any early issues."
+  },
+  {
+    "slug": "pharma-scientific",
+    "name": "Pharma & Scientific",
+    "icon": "FlaskConical",
+    "shortDescription": "Hiring for pharmaceutical, biotech and research teams.",
+    "headline": "Talent for research and development",
+    "intro": "Hiring for pharmaceutical, biotech and research teams.",
+    "expertise": "We consider scientific background, lab methods and regulated-environment experience.",
+    "typicalRoles": [
+      "Researcher",
+      "Scientist",
+      "Clinical trial specialist",
+      "Regulatory affairs expert"
+    ],
+    "talentNetwork": "Candidates across research, clinical and regulatory work.",
+    "tailoredSearch": "We start with your role, team and timeline, then plan the pharma & scientific search around them.",
+    "screening": "Qualifications and knowledge of relevant regulations.",
+    "flexibleStaffing": "Add contract support for busy periods and scale back when the work is done.",
+    "fasterHiring": "Clear briefs and regular updates keep your pharma & scientific hiring moving.",
+    "afterPlacement": "We stay in touch through onboarding and help settle any early issues."
+  },
+  {
+    "slug": "engineering",
+    "name": "Engineering",
+    "icon": "Compass",
+    "shortDescription": "Support for design, delivery and research and development teams.",
+    "headline": "Engineers for the work ahead",
+    "intro": "Support for design, delivery and research and development teams.",
+    "expertise": "Each discipline is different, so we match skills to the project stage.",
+    "typicalRoles": [
+      "Civil engineer",
+      "Mechanical engineer",
+      "Software engineer",
+      "Design engineer",
+      "Project engineer"
+    ],
+    "talentNetwork": "Engineering candidates across several disciplines.",
+    "tailoredSearch": "We start with your role, team and timeline, then plan the engineering search around them.",
+    "screening": "Technical proficiency and relevant project history.",
+    "flexibleStaffing": "Add contract support for busy periods and scale back when the work is done.",
+    "fasterHiring": "Clear briefs and regular updates keep your engineering hiring moving.",
+    "afterPlacement": "We stay in touch through onboarding and help settle any early issues."
+  },
+  {
+    "slug": "finance",
+    "name": "Finance",
+    "icon": "Landmark",
+    "shortDescription": "Hiring for banking, investment, insurance and corporate finance.",
+    "headline": "Finance people you can rely on",
+    "intro": "Hiring for banking, investment, insurance and corporate finance.",
+    "expertise": "We match candidates to your reporting, systems and regulatory needs.",
+    "typicalRoles": [
+      "Financial analyst",
+      "Accountant",
+      "Investment professional",
+      "Risk manager"
+    ],
+    "talentNetwork": "Candidates for everyday and specialist finance work.",
+    "tailoredSearch": "We start with your role, team and timeline, then plan the finance search around them.",
+    "screening": "Skills, experience and compliance knowledge.",
+    "flexibleStaffing": "Add contract support for busy periods and scale back when the work is done.",
+    "fasterHiring": "Clear briefs and regular updates keep your finance hiring moving.",
+    "afterPlacement": "We stay in touch through onboarding and help settle any early issues."
+  },
+  {
+    "slug": "executive-staffing",
+    "name": "Executive Staffing",
+    "icon": "BriefcaseBusiness",
+    "shortDescription": "Search for senior and C-suite appointments.",
+    "headline": "Leaders who fit your direction",
+    "intro": "Search for senior and C-suite appointments.",
+    "expertise": "We look at leadership record, values and the challenge the role must solve.",
+    "typicalRoles": [
+      "CEO",
+      "CFO",
+      "CTO",
+      "Senior director"
+    ],
+    "talentNetwork": "Reach experienced leaders, including those not actively applying.",
+    "tailoredSearch": "We start with your role, team and timeline, then plan the executive staffing search around them.",
+    "screening": "Discreet, in-depth assessment that protects both sides.",
+    "flexibleStaffing": "Add contract support for busy periods and scale back when the work is done.",
+    "fasterHiring": "Clear briefs and regular updates keep your executive staffing hiring moving.",
+    "afterPlacement": "We stay in touch through onboarding and help settle any early issues."
+  },
+  {
+    "slug": "aerospace",
+    "name": "Aerospace",
+    "icon": "Plane",
+    "shortDescription": "Hiring for aviation, space, defence and aerospace manufacturing.",
+    "headline": "Skills for flight and beyond",
+    "intro": "Hiring for aviation, space, defence and aerospace manufacturing.",
+    "expertise": "We account for technical standards, certifications and safety culture.",
+    "typicalRoles": [
+      "Aerospace engineer",
+      "Avionics specialist",
+      "Project manager"
+    ],
+    "talentNetwork": "Engineering and programme candidates.",
+    "tailoredSearch": "We start with your role, team and timeline, then plan the aerospace search around them.",
+    "screening": "Technical assessment and required certifications.",
+    "flexibleStaffing": "Add contract support for busy periods and scale back when the work is done.",
+    "fasterHiring": "Clear briefs and regular updates keep your aerospace hiring moving.",
+    "afterPlacement": "We stay in touch through onboarding and help settle any early issues."
+  },
+  {
+    "slug": "manufacturing",
+    "name": "Manufacturing",
+    "icon": "Factory",
+    "shortDescription": "Staffing for automotive, electronics, consumer goods and industrial plants.",
+    "headline": "Keep production on track",
+    "intro": "Staffing for automotive, electronics, consumer goods and industrial plants.",
+    "expertise": "We match experience to your processes, quality targets and shift patterns.",
+    "typicalRoles": [
+      "Production manager",
+      "Quality control specialist",
+      "Engineer"
+    ],
+    "talentNetwork": "Candidates for operations, quality and engineering.",
+    "tailoredSearch": "We start with your role, team and timeline, then plan the manufacturing search around them.",
+    "screening": "Process knowledge, quality skills and safety awareness.",
+    "flexibleStaffing": "Add contract support for busy periods and scale back when the work is done.",
+    "fasterHiring": "Clear briefs and regular updates keep your manufacturing hiring moving.",
+    "afterPlacement": "We stay in touch through onboarding and help settle any early issues."
+  },
+  {
+    "slug": "federal-state",
+    "name": "Federal & State",
+    "icon": "Building2",
+    "shortDescription": "Staffing support for federal and state agencies.",
+    "headline": "Talent for public service",
+    "intro": "Staffing support for federal and state agencies.",
+    "expertise": "We follow each agency's qualification and compliance requirements.",
+    "typicalRoles": [
+      "Administrator",
+      "Analyst",
+      "Program manager",
+      "IT specialist"
+    ],
+    "talentNetwork": "Candidates for administrative, programme and technology roles.",
+    "tailoredSearch": "We start with your role, team and timeline, then plan the federal & state search around them.",
+    "screening": "Eligibility, qualifications and any required security clearance.",
+    "flexibleStaffing": "Add contract support for busy periods and scale back when the work is done.",
+    "fasterHiring": "Clear briefs and regular updates keep your federal & state hiring moving.",
+    "afterPlacement": "We stay in touch through onboarding and help settle any early issues."
+  }
+]

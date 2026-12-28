@@ -1,0 +1,302 @@
+﻿[
+  {
+    "id": "sample-registered-nurse-hazlet",
+    "title": "Registered Nurse (Acute Care)",
+    "industry": "Healthcare",
+    "industrySlug": "healthcare",
+    "location": "Hazlet, NJ",
+    "type": "Contract",
+    "experience": "2–5 years",
+    "postedDate": "2026-12-20",
+    "sample": true,
+    "summary": "Provide direct patient care on a fast-paced acute care unit during a fixed-term staffing assignment.",
+    "description": "This role offers a contract nursing opportunity supporting an acute care department. You will collaborate with physicians, charge nurses, and allied health staff to monitor patient status, administer medications, and maintain clear clinical documentation.",
+    "responsibilities": [
+      "Conduct patient assessments, develop care plans, and track changes in condition.",
+      "Administer prescribed medications and treatments in line with clinical protocols.",
+      "Coordinate with interdisciplinary teams during rounds, handoffs, and discharge planning.",
+      "Maintain accurate, timely charting inside the electronic health record system."
+    ],
+    "requirements": [
+      "Active, unencumbered Registered Nurse (RN) licence for New Jersey.",
+      "Current BLS and ACLS certifications.",
+      "At least 2 years of recent acute care or medical-surgical nursing experience.",
+      "Clear communication skills and steady judgment under shifting priorities."
+    ]
+  },
+  {
+    "id": "sample-allied-health-coordinator-va",
+    "title": "Allied Health Coordinator",
+    "industry": "Healthcare",
+    "industrySlug": "healthcare",
+    "location": "Virginia Beach, VA",
+    "type": "Contract-to-Direct",
+    "experience": "3–5 years",
+    "postedDate": "2026-12-18",
+    "sample": true,
+    "summary": "Coordinate clinical scheduling, credential checks, and patient intake workflows across outpatient clinics.",
+    "description": "In this contract-to-direct role, you will serve as a reliable operational link between clinical staff and patients. The position starts on contract with the opportunity to transition to a permanent role based on mutual fit.",
+    "responsibilities": [
+      "Schedule appointments and follow-up visits across multiple allied health departments.",
+      "Verify patient documentation, referrals, and intake requirements prior to visits.",
+      "Track staff credentials and assist with routine administrative readiness.",
+      "Respond to patient inquiries promptly and escalate clinical questions appropriately."
+    ],
+    "requirements": [
+      "3+ years of healthcare administration or allied health coordination experience.",
+      "Familiarity with outpatient scheduling workflows and EHR documentation.",
+      "Strong organizational habits and comfort balancing daily competing requests.",
+      "High standard for patient privacy and clear, courteous communication."
+    ]
+  },
+  {
+    "id": "sample-software-developer-nyc",
+    "title": "Software Developer (Full-Stack)",
+    "industry": "IT",
+    "industrySlug": "it",
+    "location": "New York, NY",
+    "type": "Direct",
+    "experience": "4–7 years",
+    "postedDate": "2026-12-22",
+    "sample": true,
+    "summary": "Design, build, and maintain customer-facing web applications and internal service APIs.",
+    "description": "This direct-hire role is designed for an experienced full-stack developer who values clean, maintainable code and pragmatic problem-solving. You will partner with product managers and designers to ship reliable features on a modern JavaScript and cloud stack.",
+    "responsibilities": [
+      "Develop responsive front-end interfaces and well-tested backend APIs.",
+      "Participate in architecture discussions, code reviews, and sprint planning.",
+      "Diagnose and resolve performance bottlenecks and production defects.",
+      "Document technical decisions and mentor junior engineers as needed."
+    ],
+    "requirements": [
+      "4+ years of production experience with modern JavaScript/TypeScript and React.",
+      "Solid background in REST APIs, relational databases, and automated testing.",
+      "Familiarity with Git workflows, CI/CD pipelines, and cloud deployment.",
+      "Ability to translate ambiguous requirements into clear engineering tasks."
+    ]
+  },
+  {
+    "id": "sample-security-analyst-remote",
+    "title": "Information Security Analyst",
+    "industry": "IT",
+    "industrySlug": "it",
+    "location": "Remote (US)",
+    "type": "Contract",
+    "experience": "3–6 years",
+    "postedDate": "2026-12-19",
+    "sample": true,
+    "summary": "Monitor security alerts, investigate incidents, and support vulnerability management across cloud and endpoint systems.",
+    "description": "This contract position focuses on strengthening day-to-day security operations. Working remotely with an IT security team, you will triage alerts, document findings, and partner with system administrators on timely remediation.",
+    "responsibilities": [
+      "Analyze SIEM alerts and escalate confirmed security incidents following response playbooks.",
+      "Coordinate vulnerability scans and track remediation across infrastructure teams.",
+      "Review identity, access, and firewall configuration changes for policy alignment.",
+      "Prepare concise incident summaries and operational security status updates."
+    ],
+    "requirements": [
+      "3+ years of hands-on experience in SOC operations or information security analysis.",
+      "Working knowledge of SIEM tools, endpoint protection, and network fundamentals.",
+      "Relevant security certification (such as Security+, CySA+, or equivalent) preferred.",
+      "Methodical documentation habits and calm execution during incident response."
+    ]
+  },
+  {
+    "id": "sample-clinical-trial-specialist-nj",
+    "title": "Clinical Trial Specialist",
+    "industry": "Pharma & Scientific",
+    "industrySlug": "pharma-scientific",
+    "location": "Hazlet, NJ",
+    "type": "Contract",
+    "experience": "3–6 years",
+    "postedDate": "2026-12-17",
+    "sample": true,
+    "summary": "Support study startup, trial master file maintenance, and site coordination for ongoing clinical studies.",
+    "description": "This contract opening supports clinical operations through documentation accuracy and steady site communication. You will help maintain inspection-ready records while coordinating timelines with investigators and internal study leads.",
+    "responsibilities": [
+      "Maintain the Trial Master File (TMF) and track essential regulatory documents.",
+      "Coordinate study startup checklists, site communications, and status trackers.",
+      "Review monitoring visit follow-up items and flag documentation gaps early.",
+      "Support audit readiness in line with Good Clinical Practice (GCP) guidelines."
+    ],
+    "requirements": [
+      "Bachelor's degree in life sciences or a related scientific field.",
+      "3+ years of experience supporting clinical trials or pharmaceutical operations.",
+      "Working knowledge of ICH-GCP guidelines and clinical documentation systems.",
+      "Strong attention to detail and dependable follow-through on deadlines."
+    ]
+  },
+  {
+    "id": "sample-regulatory-affairs-de",
+    "title": "Regulatory Affairs Associate",
+    "industry": "Pharma & Scientific",
+    "industrySlug": "pharma-scientific",
+    "location": "Lewes, DE",
+    "type": "Direct",
+    "experience": "2–5 years",
+    "postedDate": "2026-12-15",
+    "sample": true,
+    "summary": "Prepare regulatory submissions, track product labeling updates, and ensure ongoing compliance documentation.",
+    "description": "This direct-hire role sits within a life sciences regulatory team. You will collaborate with R&D, quality, and manufacturing stakeholders to assemble accurate submission packages and monitor evolving regulatory expectations.",
+    "responsibilities": [
+      "Compile, review, and track documentation for regulatory submissions and renewals.",
+      "Coordinate with cross-functional teams to gather technical data and safety updates.",
+      "Maintain organized regulatory correspondence logs and compliance calendars.",
+      "Monitor guidance updates and summarize potential impacts for internal leads."
+    ],
+    "requirements": [
+      "2+ years of regulatory affairs experience in pharmaceuticals, biotech, or medical devices.",
+      "Understanding of structured submission standards and quality documentation.",
+      "Clear technical writing and careful proofreading skills.",
+      "Ability to manage multiple concurrent product filings systematically."
+    ]
+  },
+  {
+    "id": "sample-mechanical-design-engineer-va",
+    "title": "Mechanical Design Engineer",
+    "industry": "Engineering",
+    "industrySlug": "engineering",
+    "location": "Virginia Beach, VA",
+    "type": "Contract-to-Direct",
+    "experience": "3–6 years",
+    "postedDate": "2026-12-21",
+    "sample": true,
+    "summary": "Create 3D CAD models, engineering drawings, and tolerance analyses for industrial equipment components.",
+    "description": "This contract-to-direct role invites a practical mechanical engineer to contribute from concept through prototype testing. You will collaborate closely with R&D and manufacturing engineers to ensure designs are reliable and manufacturable.",
+    "responsibilities": [
+      "Produce detailed 3D models, assemblies, and GD&T drawings using CAD software.",
+      "Perform tolerance stack-ups and basic structural or thermal checks.",
+      "Support prototype builds, design reviews, and root-cause testing.",
+      "Maintain revision control and bill-of-materials documentation."
+    ],
+    "requirements": [
+      "Bachelor's degree in Mechanical Engineering or equivalent experience.",
+      "3+ years of hands-on mechanical design experience with SolidWorks or similar CAD tools.",
+      "Understanding of GD&T, fabrication methods, and material selection.",
+      "Collaborative mindset when resolving design-for-manufacturing feedback."
+    ]
+  },
+  {
+    "id": "sample-financial-analyst-nyc",
+    "title": "Financial Analyst",
+    "industry": "Finance",
+    "industrySlug": "finance",
+    "location": "New York, NY",
+    "type": "Direct",
+    "experience": "3–5 years",
+    "postedDate": "2026-12-16",
+    "sample": true,
+    "summary": "Build budgets, variance analyses, and executive reporting packages to support sound financial planning.",
+    "description": "This permanent role supports corporate finance and department leaders with clear, accurate analysis. You will maintain forecasting models, assist with monthly close reviews, and help ensure reporting stays compliant with internal controls.",
+    "responsibilities": [
+      "Prepare monthly and quarterly variance reports comparing actuals against budget.",
+      "Maintain driver-based financial models for revenue, headcount, and operating expenses.",
+      "Partner with accounting during close cycles to reconcile accruals and allocations.",
+      "Support internal control documentation and periodic audit requests."
+    ],
+    "requirements": [
+      "Bachelor's degree in Finance, Accounting, Economics, or a related discipline.",
+      "3+ years of experience in FP&A, corporate finance, or public accounting.",
+      "Strong spreadsheet modeling skills and familiarity with ERP reporting tools.",
+      "Solid grasp of GAAP fundamentals and compliance-minded documentation."
+    ]
+  },
+  {
+    "id": "sample-cto-executive-nyc",
+    "title": "Chief Technology Officer (CTO)",
+    "industry": "Executive Staffing",
+    "industrySlug": "executive-staffing",
+    "location": "New York, NY",
+    "type": "Direct",
+    "experience": "12+ years",
+    "postedDate": "2026-12-14",
+    "sample": true,
+    "summary": "Lead engineering strategy, platform reliability, and technical organization growth in a confidential executive search.",
+    "description": "This executive staffing role represents a confidential direct search for a senior technology leader. The CTO will partner with the CEO and leadership team to align technology investments with long-term operational priorities.",
+    "responsibilities": [
+      "Define multi-year architecture, security, and platform modernization roadmaps.",
+      "Guide engineering, infrastructure, and product-delivery leadership teams.",
+      "Partner with executive peers on budgeting, risk management, and vendor strategy.",
+      "Foster a culture of accountability, technical rigor, and transparent communication."
+    ],
+    "requirements": [
+      "12+ years of progressive technology experience, including senior executive leadership.",
+      "Proven track record scaling engineering teams and mission-critical systems.",
+      "Strong fluency in cloud architecture, cybersecurity governance, and fiscal planning.",
+      "Clear executive presence and comfort operating in confidential environments."
+    ]
+  },
+  {
+    "id": "sample-avionics-specialist-remote",
+    "title": "Avionics Systems Specialist",
+    "industry": "Aerospace",
+    "industrySlug": "aerospace",
+    "location": "Remote (US)",
+    "type": "Contract",
+    "experience": "5–8 years",
+    "postedDate": "2026-12-13",
+    "sample": true,
+    "summary": "Support avionics integration documentation, requirements verification, and safety-critical system reviews.",
+    "description": "This contract assignment supports an aerospace engineering program with specialized avionics expertise. You will assist systems leads with requirement traceability, test procedure authoring, and interface verification.",
+    "responsibilities": [
+      "Review avionics subsystem requirements, interface control documents, and schematics.",
+      "Develop verification test plans and evaluate lab or simulation results.",
+      "Document discrepancies and track corrective actions with engineering leads.",
+      "Ensure deliverables align with program safety and quality standards."
+    ],
+    "requirements": [
+      "5+ years of experience with aerospace avionics systems or flight electronics.",
+      "Familiarity with DO-178C, DO-254, or comparable aerospace safety frameworks.",
+      "Experience using requirements management and systems engineering tools.",
+      "Disciplined technical writing and cross-team coordination skills."
+    ]
+  },
+  {
+    "id": "sample-production-quality-manager-in",
+    "title": "Production Quality Manager",
+    "industry": "Manufacturing",
+    "industrySlug": "manufacturing",
+    "location": "Hyderabad, India",
+    "type": "Direct",
+    "experience": "6–9 years",
+    "postedDate": "2026-12-12",
+    "sample": true,
+    "summary": "Oversee plant quality assurance processes, supplier audits, and continuous improvement initiatives on the production floor.",
+    "description": "This direct-hire role is based in Hyderabad and blends floor leadership with structured quality engineering. You will partner with production supervisors to reduce defects, standardize inspections, and sustain audit readiness.",
+    "responsibilities": [
+      "Manage daily quality assurance activities across incoming, in-process, and final inspection.",
+      "Lead root-cause investigations and corrective action (CAPA) tracking.",
+      "Coordinate internal process audits and support customer or ISO quality reviews.",
+      "Coach supervisors and technicians on documented standard operating procedures."
+    ],
+    "requirements": [
+      "Bachelor's degree in Industrial, Mechanical, or Manufacturing Engineering.",
+      "6+ years in manufacturing quality assurance with team supervision experience.",
+      "Strong working knowledge of ISO 9001, SPC, and root-cause analysis methods.",
+      "Practical, floor-ready communication style with focus on process consistency."
+    ]
+  },
+  {
+    "id": "sample-federal-it-program-manager-va",
+    "title": "IT Program Manager (Public Sector)",
+    "industry": "Federal & State",
+    "industrySlug": "federal-state",
+    "location": "Virginia Beach, VA",
+    "type": "Contract-to-Direct",
+    "experience": "6–10 years",
+    "postedDate": "2026-12-11",
+    "sample": true,
+    "summary": "Guide delivery schedules, stakeholder reporting, and compliance milestones for a public-sector IT modernization program.",
+    "description": "This contract-to-direct role supports a federal and state systems initiative requiring structured governance and clear communication. You will align technical leads, policy stakeholders, and delivery schedules.",
+    "responsibilities": [
+      "Develop and track integrated project schedules, risks, and milestone deliverables.",
+      "Prepare clear status briefings for agency stakeholders and executive sponsors.",
+      "Coordinate documentation required for compliance reviews and security authorizations.",
+      "Resolve cross-team dependencies and keep delivery aligned with contract scope."
+    ],
+    "requirements": [
+      "6+ years managing complex IT programs, preferably within federal or state environments.",
+      "Familiarity with public-sector compliance, procurement, and reporting standards.",
+      "PMP or comparable program management certification preferred.",
+      "Ability to meet applicable background and eligibility requirements for the role."
+    ]
+  }
+]

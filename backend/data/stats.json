@@ -1,0 +1,6 @@
+[
+  { "value": 200, "suffix": "+", "label": "Happy Clients" },
+  { "value": 350, "suffix": "+", "label": "Current Openings" },
+  { "value": 600, "suffix": "+", "label": "Placed" },
+  { "value": 20, "suffix": "+", "label": "Years of Experience" }
+]
