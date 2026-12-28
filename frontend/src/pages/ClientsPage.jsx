@@ -27,7 +27,11 @@ export default function ClientsPage() {
     <>
       <Seo
         title="Our Clients"
-        description="Organisations listed as clients on centstone.com across government and education, healthcare, and business and technology."
+        description="View organisations listed as clients on centstone.com across government and education, healthcare, and business and technology staffing engagements."
+        breadcrumbs={[
+          { label: 'Home', to: '/' },
+          { label: 'Our Clients' },
+        ]}
       />
 
       <PageHeader
@@ -41,8 +45,8 @@ export default function ClientsPage() {
         image={INDUSTRY_PHOTOS.finance}
       />
 
-      <section className="bg-surface py-14 lg:py-20">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-8">
+      <section className="bg-surface py-14 lg:py-16">
+        <div className="max-w-[1320px] mx-auto px-5 sm:px-6 lg:px-12">
           {/* Category Filter Buttons */}
           <div
             role="group"
@@ -90,7 +94,7 @@ export default function ClientsPage() {
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
             {filteredClients.map((client, index) => (
               <Reveal key={client.name} delay={(index % 4) * 40} className="h-full">
-                <article className="group h-full bg-white border border-border rounded-xl p-5 sm:p-6 min-h-[156px] flex flex-col justify-between transition-all duration-200 hover:border-ink-950/30 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]">
+                <article className="group h-full bg-white border border-border rounded-[6px] p-5 sm:p-6 min-h-[156px] flex flex-col justify-between transition-all duration-200 hover:border-ink-950/30 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]">
                   <div className="flex items-start justify-between gap-3">
                     <ClientLogo
                       client={client}
@@ -98,10 +102,10 @@ export default function ClientsPage() {
                     />
                   </div>
                   <div className="mt-5">
-                    <span className="block text-[11px] font-semibold uppercase tracking-[0.12em] text-muted group-hover:text-accent transition-colors duration-200">
+                    <span className="block text-[13px] font-semibold uppercase tracking-[0.12em] text-muted group-hover:text-accent transition-colors duration-200">
                       {client.category}
                     </span>
-                    <h2 className="font-display text-[19px] sm:text-[21px] font-medium text-ink-950 leading-snug mt-1.5">
+                    <h2 className="font-display text-[24px] font-medium text-ink-950 leading-snug mt-1.5">
                       {client.name}
                     </h2>
                   </div>
@@ -113,21 +117,21 @@ export default function ClientsPage() {
       </section>
 
       {/* Closing Banner */}
-      <section className="bg-white py-14 lg:py-20 border-t border-border">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-8">
+      <section className="bg-white py-14 lg:py-16 border-t border-border">
+        <div className="max-w-[1320px] mx-auto px-5 sm:px-6 lg:px-12">
           <Reveal>
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-8">
               <div className="max-w-[540px]">
-                <h2 className="font-display text-[32px] lg:text-[40px] font-medium tracking-[-0.02em] leading-[1.1] text-ink-950">
+                <h2 className="font-display text-[32px] lg:text-[48px] font-medium tracking-[-0.02em] leading-[1.1] text-ink-950">
                   Looking to build your team?
                 </h2>
-                <p className="mt-3 text-[17px] text-muted leading-relaxed">
+                <p className="mt-3 text-[16px] lg:text-[17px] text-muted leading-relaxed">
                   Share your open role details and preferred hiring model to start a search.
                 </p>
               </div>
               <Link
                 to="/employers#enquiry"
-                className="group inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-accent hover:bg-accent-hover hover:shadow-[0_8px_24px_-8px_rgba(242,16,28,0.45)] active:scale-[0.98] text-white font-semibold text-[15px] transition-all duration-200 shrink-0"
+                className="group inline-flex items-center justify-center gap-2 h-12 px-6 rounded-[6px] bg-accent hover:bg-accent-hover hover:shadow-[0_8px_24px_-8px_rgba(242,16,28,0.45)] active:scale-[0.98] text-white font-semibold text-[16px] transition-all duration-200 shrink-0"
               >
                 Hire talent
                 <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true" />

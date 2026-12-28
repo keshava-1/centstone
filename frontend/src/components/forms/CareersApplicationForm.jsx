@@ -213,9 +213,6 @@ export default function CareersApplicationForm({ selectedRole = '' }) {
             </p>
             <p className="text-sm font-bold text-ink-950">{values.role}</p>
           </div>
-          <span className="inline-flex items-center px-2 py-0.5 rounded-md bg-white border border-border text-[11px] font-semibold text-ink-800">
-            Sample
-          </span>
         </div>
       )}
 

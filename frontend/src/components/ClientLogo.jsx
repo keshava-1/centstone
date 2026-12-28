@@ -233,6 +233,8 @@ export default function ClientLogo({ client, size = 'md', className = '' }) {
         <img
           src={client.logo}
           alt={`${client.name} logo`}
+          width={size === 'sm' ? 40 : 48}
+          height={size === 'sm' ? 40 : 48}
           loading="lazy"
           onError={() => setImageFailed(true)}
           className="w-full h-full object-contain"

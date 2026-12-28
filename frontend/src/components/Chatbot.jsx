@@ -297,7 +297,7 @@ export default function Chatbot() {
           role="dialog"
           aria-modal="true"
           aria-label="Centstone Help"
-          className="fixed inset-0 sm:inset-auto sm:bottom-14 sm:right-6 z-50 w-full h-full sm:w-[380px] sm:h-[580px] sm:max-h-[calc(100vh-5rem)] bg-white sm:rounded-2xl shadow-2xl border border-[#EAEAEA] flex flex-col overflow-hidden"
+          className="fixed bottom-12 right-4 left-4 sm:left-auto sm:bottom-14 sm:right-6 z-50 sm:w-[380px] h-[min(72dvh,520px)] sm:h-[580px] sm:max-h-[calc(100vh-5rem)] bg-white rounded-2xl shadow-2xl border border-[#EAEAEA] flex flex-col overflow-hidden"
         >
           {/* Header */}
           <header className="bg-[#141414] text-white px-4 py-3.5 flex items-center justify-between shrink-0 border-b border-white/10">

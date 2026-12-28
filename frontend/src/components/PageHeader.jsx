@@ -11,12 +11,16 @@ export default function PageHeader({
   children,
 }) {
   return (
-    <section className="relative bg-ink-950 bg-grid-navy text-white border-b border-ink-800 overflow-hidden min-h-[240px] sm:min-h-[300px] lg:min-h-[360px] flex items-center">
+    <section className="relative bg-ink-950 bg-grid-navy text-white border-b border-ink-800 overflow-hidden min-h-[240px] sm:min-h-[300px] lg:min-h-[640px] flex items-center">
       {image && (
         <>
           <img
             src={image.src}
-            alt={image.alt}
+            alt=""
+            width={1600}
+            height={900}
+            loading="eager"
+            fetchPriority="high"
             className="absolute inset-0 w-full h-full object-cover object-center"
           />
           <div
@@ -27,10 +31,10 @@ export default function PageHeader({
       )}
       <AmbientBackground variant="navy" showBubbles={false} />
 
-      <div className="relative z-10 w-full max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-8 py-14 lg:py-20">
+      <div className="relative z-10 w-full max-w-[1320px] mx-auto px-5 sm:px-6 lg:px-12 py-14 lg:py-[120px]">
         {breadcrumbs.length > 0 && (
           <nav aria-label="Breadcrumb" className="mb-5">
-            <ol className="flex flex-wrap items-center gap-1.5 text-xs text-white/85">
+            <ol className="flex flex-wrap items-center gap-1.5 text-[13px] text-white/85">
               {breadcrumbs.map((crumb, index) => {
                 const isLast = index === breadcrumbs.length - 1;
                 return (
@@ -58,18 +62,18 @@ export default function PageHeader({
         )}
 
         {eyebrow && (
-          <p className="hero-enter hero-enter-1 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-white/90 mb-3">
+          <p className="hero-enter hero-enter-1 inline-flex items-center gap-2 text-[13px] font-semibold uppercase tracking-[0.18em] text-white/90 mb-3">
             <span className="w-2 h-2 rounded-full bg-accent shadow-[0_0_0_4px_rgba(242,16,28,0.28)]" aria-hidden="true" />
             {eyebrow}
           </p>
         )}
 
-        <h1 className="hero-enter hero-enter-2 font-display text-[36px] sm:text-[46px] lg:text-[56px] font-medium tracking-[-0.02em] leading-[1.06] max-w-2xl drop-shadow-[0_2px_12px_rgba(6,6,6,0.45)]">
+        <h1 className="hero-enter hero-enter-2 font-display text-[42px] sm:text-[54px] lg:text-[76px] font-medium tracking-[-0.02em] leading-[1.02] max-w-3xl drop-shadow-[0_2px_12px_rgba(6,6,6,0.45)]">
           {title}
         </h1>
 
         {description && (
-          <p className="hero-enter hero-enter-3 mt-4 text-[17px] text-white/90 leading-[1.6] max-w-xl drop-shadow-[0_1px_8px_rgba(6,6,6,0.45)]">
+          <p className="hero-enter hero-enter-3 mt-4 text-[16px] lg:text-[20px] text-white/90 leading-[1.6] max-w-xl drop-shadow-[0_1px_8px_rgba(6,6,6,0.45)]">
             {description}
           </p>
         )}

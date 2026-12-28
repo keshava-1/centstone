@@ -45,7 +45,7 @@ export default function Header() {
   }, [menuOpen]);
 
   const navLinkClass = ({ isActive }) =>
-    `relative whitespace-nowrap text-[15px] font-medium transition-colors duration-200 px-1 py-2 after:absolute after:left-0 after:right-0 after:bottom-0.5 after:h-[2px] after:bg-accent after:rounded-full after:origin-left after:transition-transform after:duration-200 ${
+    `relative whitespace-nowrap text-[16px] font-medium transition-colors duration-200 px-1 py-2 after:absolute after:left-0 after:right-0 after:bottom-0.5 after:h-[2px] after:bg-accent after:rounded-full after:origin-left after:transition-transform after:duration-200 ${
       isActive
         ? 'text-ink-950 after:scale-x-100'
         : 'text-muted hover:text-ink-950 after:scale-x-0 hover:after:scale-x-100'
@@ -65,12 +65,8 @@ export default function Header() {
           Skip to main content
         </a>
 
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-8">
-          <div
-            className={`flex items-center justify-between gap-4 transition-all duration-200 ${
-              scrolled ? 'h-[72px]' : 'h-[84px]'
-            }`}
-          >
+        <div className="max-w-[1320px] mx-auto px-5 sm:px-6 lg:px-12">
+          <div className="flex items-center justify-between gap-4 h-[80px] transition-all duration-200">
             <Logo variant="dark" />
 
             {/* Desktop Navigation */}
@@ -86,7 +82,7 @@ export default function Header() {
             <div className="hidden min-[1100px]:flex items-center gap-3 shrink-0">
               <Link
                 to="/employers#enquiry"
-                className="inline-flex items-center justify-center whitespace-nowrap px-4 py-2 text-[14px] font-semibold rounded-lg bg-accent text-white hover:bg-accent-hover active:scale-[0.98] transition-all duration-200"
+                className="inline-flex items-center justify-center whitespace-nowrap h-12 px-6 text-[16px] font-semibold rounded-[6px] bg-accent text-white hover:bg-accent-hover active:scale-[0.98] transition-all duration-200"
               >
                 Hire talent
               </Link>
@@ -160,7 +156,7 @@ export default function Header() {
               <Link
                 to="/employers#enquiry"
                 onClick={() => setMenuOpen(false)}
-                className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-lg bg-accent hover:bg-accent-hover active:scale-[0.98] text-white font-semibold text-base transition-all duration-200"
+                className="inline-flex items-center justify-center gap-2 h-12 px-6 rounded-[6px] bg-accent hover:bg-accent-hover active:scale-[0.98] text-white font-semibold text-[16px] transition-all duration-200"
               >
                 Hire talent
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -168,7 +164,7 @@ export default function Header() {
               <Link
                 to="/jobs"
                 onClick={() => setMenuOpen(false)}
-                className="inline-flex items-center justify-center px-5 py-3.5 rounded-lg border border-navy-900/25 text-navy-900 hover:bg-surface active:scale-[0.98] font-semibold text-base transition-all duration-200"
+                className="inline-flex items-center justify-center h-12 px-6 rounded-[6px] border border-navy-900/25 text-navy-900 hover:bg-surface active:scale-[0.98] font-semibold text-[16px] transition-all duration-200"
               >
                 Find jobs
               </Link>

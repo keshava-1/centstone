@@ -31,7 +31,11 @@ export default function TermsPage() {
     <>
       <Seo
         title="Terms of Use"
-        description="Terms of use for the Centstone staffing and workforce solutions website."
+        description="Review the Centstone Terms of Use covering acceptable website use, job applications, employer enquiries, external links, and engagement agreements."
+        breadcrumbs={[
+          { label: 'Home', to: '/' },
+          { label: 'Terms' },
+        ]}
       />
 
       <PageHeader
@@ -45,12 +49,12 @@ export default function TermsPage() {
         image={INDUSTRY_PHOTOS.finance}
       />
 
-      <section className="max-w-3xl mx-auto px-5 sm:px-6 lg:px-8 py-14 lg:py-20">
+      <section className="max-w-3xl mx-auto px-5 sm:px-6 lg:px-12 py-14 lg:py-[120px]">
         <div className="space-y-8">
           {SECTIONS.map((section) => (
             <div key={section.title} className="border-b border-border pb-6 last:border-b-0">
-              <h2 className="font-display text-xl font-medium text-ink-950 mb-2">{section.title}</h2>
-              <p className="text-sm sm:text-base text-muted leading-relaxed">{section.body}</p>
+              <h2 className="font-display text-[24px] font-medium text-ink-950 mb-2">{section.title}</h2>
+              <p className="text-[16px] lg:text-[17px] text-muted leading-relaxed">{section.body}</p>
             </div>
           ))}
         </div>

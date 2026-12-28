@@ -126,7 +126,7 @@ export default function Footer() {
 
   return (
     <footer className="bg-[#141414] text-white border-t border-white/15">
-      <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-8 pt-16 pb-10">
+      <div className="max-w-[1320px] mx-auto px-5 sm:px-6 lg:px-12 py-14 lg:py-16">
         {/* Top CTA Strip */}
         <div className="pb-10 border-b border-white/15 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
           <p className="font-display text-[22px] sm:text-[26px] font-semibold tracking-tight text-white leading-snug">
@@ -135,13 +135,13 @@ export default function Footer() {
           <div className="flex flex-wrap items-center gap-3 shrink-0">
             <Link
               to="/employers#enquiry"
-              className="inline-flex items-center justify-center px-5 py-2.5 text-[15px] font-semibold rounded-lg bg-[#F2101C] text-white hover:bg-[#D00D17] active:scale-[0.98] transition-all duration-200"
+              className="inline-flex items-center justify-center h-12 px-6 text-[16px] font-semibold rounded-[6px] bg-[#F2101C] text-white hover:bg-[#D00D17] active:scale-[0.98] transition-all duration-200"
             >
               Hire talent
             </Link>
             <Link
               to="/jobs"
-              className="inline-flex items-center justify-center px-5 py-2.5 text-[15px] font-semibold rounded-lg border border-white/25 text-white hover:border-white/60 hover:bg-white/10 active:scale-[0.98] transition-all duration-200"
+              className="inline-flex items-center justify-center h-12 px-6 text-[16px] font-semibold rounded-[6px] border border-white/25 text-white hover:border-white/60 hover:bg-white/10 active:scale-[0.98] transition-all duration-200"
             >
               Find jobs
             </Link>

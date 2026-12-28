@@ -7,12 +7,39 @@
     "headline": "Tech teams that deliver",
     "intro": "We help you hire IT people to build, run and secure your systems.",
     "expertise": "We look at the stack, certifications and project experience each role needs.",
+    "overview": "Technology teams need people who can build reliable software, keep systems running and protect data. We support short projects, team expansion and permanent hiring.",
     "typicalRoles": [
       "Software developer",
       "System administrator",
       "Cyber security specialist",
       "Project manager"
     ],
+    "roles": [
+      "Software Developer",
+      "DevOps Engineer",
+      "Cloud Engineer",
+      "Data Engineer",
+      "Cyber Security Analyst",
+      "QA Engineer",
+      "System Administrator",
+      "Project Manager"
+    ],
+    "skills": [
+      "Programming and code review",
+      "Cloud platforms",
+      "Databases and SQL",
+      "Security practices",
+      "Automation and CI/CD",
+      "Clear communication"
+    ],
+    "certifications": [
+      "AWS Certified Solutions Architect",
+      "Microsoft Azure Administrator",
+      "CompTIA Security+",
+      "CISSP",
+      "PMP"
+    ],
+    "challenge": "Tools change quickly, so a matching job title does not always mean matching hands-on experience.",
     "talentNetwork": "Reach developer, infrastructure and security candidates.",
     "tailoredSearch": "We start with your role, team and timeline, then plan the information technology search around them.",
     "screening": "Technical assessment matched to your tools, plus communication fit.",
@@ -28,12 +55,39 @@
     "headline": "People who keep care moving",
     "intro": "Staffing support for hospitals, clinics and long-term care.",
     "expertise": "Care settings differ, so we match experience to your patients and shifts.",
+    "overview": "Healthcare providers need qualified staff who can deliver safe care and keep services covered. We help with temporary cover as well as long-term positions.",
     "typicalRoles": [
       "Registered nurse",
       "Physician",
       "Allied health professional",
       "Administrative staff"
     ],
+    "roles": [
+      "Registered Nurse",
+      "Licensed Practical Nurse",
+      "Medical Assistant",
+      "Physical Therapist",
+      "Radiologic Technologist",
+      "Lab Technician",
+      "Medical Coder",
+      "Practice Administrator"
+    ],
+    "skills": [
+      "Patient care",
+      "Accurate documentation",
+      "Electronic health records",
+      "Infection control",
+      "Teamwork",
+      "Calm decision making"
+    ],
+    "certifications": [
+      "RN or LPN license",
+      "BLS",
+      "ACLS",
+      "ARRT",
+      "CPC"
+    ],
+    "challenge": "Licenses and credentials must be checked and current before a candidate can start.",
     "talentNetwork": "Clinical and non-clinical candidates for short or long assignments.",
     "tailoredSearch": "We start with your role, team and timeline, then plan the healthcare search around them.",
     "screening": "Licence, credential and compliance checks before placement.",
@@ -49,12 +103,38 @@
     "headline": "Talent for research and development",
     "intro": "Hiring for pharmaceutical, biotech and research teams.",
     "expertise": "We consider scientific background, lab methods and regulated-environment experience.",
+    "overview": "Pharmaceutical and research organisations need careful people who can follow strict procedures and record results accurately, from the laboratory to production.",
     "typicalRoles": [
       "Researcher",
       "Scientist",
       "Clinical trial specialist",
       "Regulatory affairs expert"
     ],
+    "roles": [
+      "Research Scientist",
+      "Lab Technician",
+      "Quality Control Analyst",
+      "Quality Assurance Specialist",
+      "Clinical Research Associate",
+      "Regulatory Affairs Specialist",
+      "Validation Engineer",
+      "Biostatistician"
+    ],
+    "skills": [
+      "Laboratory techniques",
+      "GMP and GLP awareness",
+      "Data integrity",
+      "Technical writing",
+      "Statistical analysis",
+      "Attention to detail"
+    ],
+    "certifications": [
+      "ACRP or SOCRA clinical research certification",
+      "RAC",
+      "ASQ Certified Quality Auditor",
+      "Six Sigma"
+    ],
+    "challenge": "Regulated work needs both scientific knowledge and disciplined documentation.",
     "talentNetwork": "Candidates across research, clinical and regulatory work.",
     "tailoredSearch": "We start with your role, team and timeline, then plan the pharma & scientific search around them.",
     "screening": "Qualifications and knowledge of relevant regulations.",
@@ -70,6 +150,7 @@
     "headline": "Engineers for the work ahead",
     "intro": "Support for design, delivery and research and development teams.",
     "expertise": "Each discipline is different, so we match skills to the project stage.",
+    "overview": "Engineering projects depend on people who can design, test and deliver safely. We support single specialist hires and project-based teams.",
     "typicalRoles": [
       "Civil engineer",
       "Mechanical engineer",
@@ -77,6 +158,31 @@
       "Design engineer",
       "Project engineer"
     ],
+    "roles": [
+      "Mechanical Engineer",
+      "Electrical Engineer",
+      "Civil Engineer",
+      "Design Engineer",
+      "Process Engineer",
+      "CAD Designer",
+      "Field Engineer",
+      "Engineering Project Manager"
+    ],
+    "skills": [
+      "CAD tools",
+      "Technical drawings",
+      "Root cause analysis",
+      "Safety standards",
+      "Project planning",
+      "Cross-team communication"
+    ],
+    "certifications": [
+      "FE or PE license",
+      "PMP",
+      "Six Sigma",
+      "Certified SolidWorks Professional"
+    ],
+    "challenge": "Each discipline is specialised, so screening must match the exact project and tools.",
     "talentNetwork": "Engineering candidates across several disciplines.",
     "tailoredSearch": "We start with your role, team and timeline, then plan the engineering search around them.",
     "screening": "Technical proficiency and relevant project history.",
@@ -92,12 +198,39 @@
     "headline": "Finance people you can rely on",
     "intro": "Hiring for banking, investment, insurance and corporate finance.",
     "expertise": "We match candidates to your reporting, systems and regulatory needs.",
+    "overview": "Finance teams need accurate and trustworthy professionals for daily accounting, reporting and planning, especially around month end and audit periods.",
     "typicalRoles": [
       "Financial analyst",
       "Accountant",
       "Investment professional",
       "Risk manager"
     ],
+    "roles": [
+      "Accountant",
+      "Financial Analyst",
+      "Auditor",
+      "Payroll Specialist",
+      "Accounts Payable Specialist",
+      "Controller",
+      "Risk Analyst",
+      "Tax Associate"
+    ],
+    "skills": [
+      "Financial reporting",
+      "Excel modelling",
+      "ERP and accounting software",
+      "Reconciliation",
+      "Regulatory awareness",
+      "Confidentiality"
+    ],
+    "certifications": [
+      "CPA",
+      "CFA",
+      "CMA",
+      "CIA",
+      "FRM"
+    ],
+    "challenge": "Roles often handle sensitive information, so accuracy and trust matter as much as technical skill.",
     "talentNetwork": "Candidates for everyday and specialist finance work.",
     "tailoredSearch": "We start with your role, team and timeline, then plan the finance search around them.",
     "screening": "Skills, experience and compliance knowledge.",
@@ -113,12 +246,38 @@
     "headline": "Leaders who fit your direction",
     "intro": "Search for senior and C-suite appointments.",
     "expertise": "We look at leadership record, values and the challenge the role must solve.",
+    "overview": "Senior hires shape the direction of an organisation. We run a focused and confidential search built around the leadership the role needs.",
     "typicalRoles": [
       "CEO",
       "CFO",
       "CTO",
       "Senior director"
     ],
+    "roles": [
+      "Chief Executive Officer",
+      "Chief Financial Officer",
+      "Chief Technology Officer",
+      "Chief Operating Officer",
+      "Vice President",
+      "Director",
+      "General Manager",
+      "Head of Human Resources"
+    ],
+    "skills": [
+      "Strategic planning",
+      "Team leadership",
+      "Budget ownership",
+      "Change management",
+      "Stakeholder communication",
+      "Sound judgement"
+    ],
+    "certifications": [
+      "MBA or equivalent",
+      "PMP",
+      "CPA for finance leaders",
+      "SHRM-SCP for HR leaders"
+    ],
+    "challenge": "Strong leaders are often not actively job hunting and need a discreet approach.",
     "talentNetwork": "Reach experienced leaders, including those not actively applying.",
     "tailoredSearch": "We start with your role, team and timeline, then plan the executive staffing search around them.",
     "screening": "Discreet, in-depth assessment that protects both sides.",
@@ -134,11 +293,37 @@
     "headline": "Skills for flight and beyond",
     "intro": "Hiring for aviation, space, defence and aerospace manufacturing.",
     "expertise": "We account for technical standards, certifications and safety culture.",
+    "overview": "Aerospace work demands precision, traceability and a strong safety mindset across design, manufacturing and maintenance.",
     "typicalRoles": [
       "Aerospace engineer",
       "Avionics specialist",
       "Project manager"
     ],
+    "roles": [
+      "Aerospace Engineer",
+      "Avionics Technician",
+      "Systems Engineer",
+      "Quality Inspector",
+      "Manufacturing Engineer",
+      "Aircraft Mechanic",
+      "Test Engineer",
+      "Supply Chain Specialist"
+    ],
+    "skills": [
+      "Systems engineering",
+      "Quality and inspection",
+      "Technical documentation",
+      "Composite and metal processes",
+      "CAD and simulation",
+      "Safety awareness"
+    ],
+    "certifications": [
+      "FAA Airframe and Powerplant (A&P)",
+      "AS9100 auditor training",
+      "IPC soldering certification",
+      "Six Sigma"
+    ],
+    "challenge": "Some positions have citizenship, clearance or export-control requirements that limit who can apply.",
     "talentNetwork": "Engineering and programme candidates.",
     "tailoredSearch": "We start with your role, team and timeline, then plan the aerospace search around them.",
     "screening": "Technical assessment and required certifications.",
@@ -154,11 +339,37 @@
     "headline": "Keep production on track",
     "intro": "Staffing for automotive, electronics, consumer goods and industrial plants.",
     "expertise": "We match experience to your processes, quality targets and shift patterns.",
+    "overview": "Manufacturers need dependable people to keep production safe, on schedule and to the right quality, including during seasonal demand.",
     "typicalRoles": [
       "Production manager",
       "Quality control specialist",
       "Engineer"
     ],
+    "roles": [
+      "Production Supervisor",
+      "Machine Operator",
+      "CNC Machinist",
+      "Maintenance Technician",
+      "Quality Inspector",
+      "Production Planner",
+      "Warehouse Associate",
+      "Plant Manager"
+    ],
+    "skills": [
+      "Equipment operation",
+      "Lean methods",
+      "Preventive maintenance",
+      "Quality checks",
+      "Workplace safety",
+      "Shift teamwork"
+    ],
+    "certifications": [
+      "OSHA 10 or 30",
+      "Forklift operator certification",
+      "Six Sigma",
+      "CMRT"
+    ],
+    "challenge": "Shift coverage and sudden changes in demand require people who can start quickly.",
     "talentNetwork": "Candidates for operations, quality and engineering.",
     "tailoredSearch": "We start with your role, team and timeline, then plan the manufacturing search around them.",
     "screening": "Process knowledge, quality skills and safety awareness.",
@@ -174,12 +385,38 @@
     "headline": "Talent for public service",
     "intro": "Staffing support for federal and state agencies.",
     "expertise": "We follow each agency's qualification and compliance requirements.",
+    "overview": "Government programmes need professionals who understand formal processes, documentation and compliance.",
     "typicalRoles": [
       "Administrator",
       "Analyst",
       "Program manager",
       "IT specialist"
     ],
+    "roles": [
+      "Program Analyst",
+      "Contract Specialist",
+      "Policy Analyst",
+      "IT Specialist",
+      "Administrative Officer",
+      "Grants Coordinator",
+      "Compliance Officer",
+      "Project Manager"
+    ],
+    "skills": [
+      "Policy and compliance",
+      "Report writing",
+      "Procurement processes",
+      "Records management",
+      "Data security",
+      "Stakeholder coordination"
+    ],
+    "certifications": [
+      "PMP",
+      "CompTIA Security+",
+      "Certified Federal Contracts Manager (CFCM)",
+      "CGFM"
+    ],
+    "challenge": "Background checks and clearance requirements can lengthen hiring timelines.",
     "talentNetwork": "Candidates for administrative, programme and technology roles.",
     "tailoredSearch": "We start with your role, team and timeline, then plan the federal & state search around them.",
     "screening": "Eligibility, qualifications and any required security clearance.",

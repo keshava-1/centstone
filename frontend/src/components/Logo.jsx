@@ -15,6 +15,8 @@ export default function Logo({ variant = 'dark' }) {
       <img
         src={src}
         alt="Centstone — Each Step Forward"
+        width={180}
+        height={56}
         className="h-[44px] md:h-[56px] w-auto"
       />
     </Link>
