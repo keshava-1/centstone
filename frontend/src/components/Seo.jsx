@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import company from '@/data/company.json';
 
-const SITE_URL = 'https://lively-kheer-ead323.netlify.app';
+const SITE_URL = 'https://subtle-zuccutto-82e587.netlify.app';
 const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.png`;
 const DEFAULT_DESCRIPTION =
   'Centstone connects employers and job seekers across nine industries through contract, contract-to-direct, and direct hiring staffing solutions.';

@@ -216,6 +216,7 @@ function doPost(e) {
     const sheet = getOrCreateTab(ss, cfg.tabName, cfg.headers);
     const row = cfg.mapRow(fields, resumeUrl);
     sheet.appendRow(row);
+    sendNotification(cfg, row);
 
     return jsonResponse({ ok: true });
   } catch (err) {
@@ -230,6 +231,45 @@ function doPost(e) {
       // Ignore if lock was not acquired
     }
   }
+}
+
+function sendNotification(cfg, row) {
+  try {
+    const recipient = Session.getEffectiveUser().getEmail();
+    if (!recipient) return;
+
+    let replyTo = '';
+    const lines = cfg.headers.map((header, index) => {
+      const value = row[index] instanceof Date ? row[index].toISOString() : String(row[index] == null ? '' : row[index]);
+      const lowerHeader = String(header).toLowerCase();
+      if (!replyTo && (lowerHeader === 'email' || lowerHeader === 'work email')) {
+        replyTo = value.replace(/^'/, '').trim();
+      }
+      return `${header}: ${value}`;
+    });
+
+    const options = {
+      to: recipient,
+      subject: `New ${cfg.tabName} submission`,
+      body: lines.join('\n'),
+    };
+    if (replyTo) {
+      options.replyTo = replyTo;
+    }
+
+    MailApp.sendEmail(options);
+  } catch (_) {
+    // Ignore email errors so a failed notification never fails the submission
+  }
+}
+
+function testEmail() {
+  const recipient = Session.getEffectiveUser().getEmail();
+  MailApp.sendEmail({
+    to: recipient,
+    subject: 'Centstone Apps Script test email',
+    body: 'Email notifications are configured and working.',
+  });
 }
 
 function saveResumeToDrive(file) {

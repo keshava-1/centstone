@@ -2,7 +2,7 @@
 
 A frontend-only concept redesign of the Centstone staffing website (`centstone.com`) built for a new-hire assignment. Every page includes `noindex, nofollow` and the footer clearly displays **"Concept redesign, not the official site."**
 
-**Live site:** https://lively-kheer-ead323.netlify.app
+**Live site:** https://subtle-zuccutto-82e587.netlify.app
 
 ## Features
 - Employer requirement, talent pool, job application, careers and contact forms with validation
@@ -19,8 +19,8 @@ A frontend-only concept redesign of the Centstone staffing website (`centstone.c
 
 ## Design System
 - **Palette:** red (`#F2101C`), charcoal black (`#141414`) and white
-- **Brand logo:** `frontend/src/assets/centstone-logo.png`
-- **Typography:** Inter and Fraunces, mobile-first layout, sticky navigation header, accessible labels, keyboard focus rings, and good colour contrast
+- **Brand logo:** `frontend/src/assets/centstone-logo.png` and `frontend/src/assets/centstone-logo-white.png`
+- **Typography & Layout:** Inter and Fraunces, mobile-first responsive layout (`1320px` desktop max container width with `48px` side padding, `6px` card/image corner radius), `80px` sticky navigation header, accessible labels, keyboard focus rings, and good colour contrast
 
 ## Folder Structure
 ```text
@@ -37,30 +37,32 @@ centstone/
 │   └── README.md              # Documents backend JSON files & fields
 ├── frontend/
 │   ├── public/
-│   │   └── _redirects         # SPA fallback rule for Netlify
+│   │   ├── _redirects         # SPA fallback rule for Netlify
+│   │   ├── favicon.svg
+│   │   └── og-image.png       # 1200x630 Open Graph & Twitter share image
 │   ├── src/
-│   │   ├── assets/            # Centstone logo
+│   │   ├── assets/            # Centstone logos, hero photo & industry photos
 │   │   ├── components/
 │   │   │   ├── forms/         # EmployerEnquiryForm, TalentPoolForm, JobApplicationForm, CareersApplicationForm, ContactForm
 │   │   │   ├── Chatbot.jsx
-│   │   │   ├── Header.jsx     # Sticky header + mobile menu
+│   │   │   ├── Header.jsx     # Sticky header (80px) + mobile menu
 │   │   │   ├── Footer.jsx     # Full footer + offices + concept label
 │   │   │   ├── JobCard.jsx
 │   │   │   ├── Logo.jsx
 │   │   │   ├── PageHeader.jsx
 │   │   │   ├── IndustryIcon.jsx
 │   │   │   ├── ScrollToTop.jsx
-│   │   │   └── Seo.jsx        # Unique per-page title, description & noindex
-│   │   ├── data/              # Static UI/page content (company, services, industries, offices)
+│   │   │   └── Seo.jsx        # Per-route title (<60 chars), description (140-160 chars), canonical, OG/Twitter, BreadcrumbList JSON-LD & noindex
+│   │   ├── data/              # Static UI/page content (company, services, industries with overview/roles/skills/certifications/challenge, industryPhotos, offices)
 │   │   ├── layouts/
 │   │   │   └── SiteLayout.jsx
-│   │   ├── pages/             # All routes including 404, Privacy, Terms
+│   │   ├── pages/             # Lazy-loaded routes including 404, Privacy, Terms
 │   │   ├── utils/
 │   │   │   └── formHelpers.js # Validation & Google Apps Script submission helpers
-│   │   ├── App.jsx
+│   │   ├── App.jsx            # React.lazy + Suspense route code-splitting
 │   │   ├── index.css
 │   │   └── main.jsx
-│   ├── index.html             # Inter font, meta description & root mount
+│   ├── index.html             # Fonts, static OG/Twitter/canonical defaults, noindex & root mount
 │   ├── package.json
 │   └── vite.config.js         # server.fs.allow + @data alias -> ../backend/data
 ├── netlify.toml               # base "frontend", build "npm run build", publish "dist"
@@ -117,7 +119,8 @@ Copy `frontend/.env.example` to `frontend/.env` and set:
 6. Test refreshing a nested route (e.g., `/industries/healthcare` or `/jobs/sample-registered-nurse-hazlet`) to confirm `public/_redirects` works.
 
 ## Limitations
-- **Concept redesign only:** Not the official Centstone site; all job listings and internal career openings are clearly labeled `"Sample"`.
+- **Concept redesign only:** Not the official Centstone site; the footer displays `"Concept redesign, not the official site"` and all pages include `noindex, nofollow`.
+- **Sample data:** job listings and internal career openings are made-up examples, not real Centstone vacancies.
 - **No backend or database:** Updating jobs or openings requires editing `/backend/data/*.json` and redeploying.
 - **Form submissions:** Live form submissions and resume uploads require `VITE_SHEETS_URL` to be set to a deployed Google Apps Script Web App URL.
 - **Sample legal pages:** Privacy and Terms pages contain plain-language sample text marked `"Sample, not legal advice."`
